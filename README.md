@@ -1,5 +1,4 @@
 # search-wikipidea
-# Wikipedia Search App
 
 ## About
 Wikipedia Search App is a web application that allows users to search for information from Wikipedia. Users can enter a keyword and view related search results with titles, descriptions, and links to Wikipedia pages.
